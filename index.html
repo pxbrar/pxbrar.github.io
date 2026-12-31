@@ -80,7 +80,8 @@ section.wrap{padding-top:72px;padding-bottom:8px}
 .hero canvas{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;pointer-events:none}
 .hero .say{font:650 clamp(1.5rem,3vw,2rem)/1.2 var(--display);margin-top:18px;max-width:30ch;text-wrap:balance;letter-spacing:-0.02em}
 .pitch-note{color:var(--muted);font-size:.875rem;margin-top:18px}
-.hero .who{color:var(--muted);margin-top:14px}
+.hero .say span{display:block}
+section#contact{padding-bottom:72px}
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);text-decoration:none;font-weight:500}
 .btn.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -107,8 +108,7 @@ section.wrap{padding-top:72px;padding-bottom:8px}
   <section class="hero" aria-label="Introduction">
     <canvas id="pitch" aria-hidden="true"></canvas>
     <h1>Prabhdeep Brar</h1>
-    <p class="say">Build it. Test it. Keep it running.</p>
-    <p class="who">Systems analyst and developer in Ontario. I take a problem from the first conversation to a working product, then stay with it after launch.</p>
+    <p class="say">I build systems that keep running. <span>So do I.</span></p>
     <div class="actions">
       <a class="btn main" href="#contact">Get in touch</a>
       <a class="btn" href="https://github.com/pxbrar">GitHub</a>
@@ -427,8 +427,6 @@ section.wrap{padding-top:72px;padding-bottom:8px}
 .contact .k{color:var(--muted);width:90px}
 .contact a{font-weight:500}
 .copy{margin-left:auto}
-footer{color:var(--muted);font-size:.9rem;padding:48px 0 40px}
-footer p{max-width:none}
 </style>
 <section class="wrap" id="contact" aria-labelledby="contact-h">
   <h2 id="contact-h">Contact</h2>
@@ -441,9 +439,6 @@ footer p{max-width:none}
 
 </main>
 
-<footer class="wrap">
-  <p>Built with an AI coding assistant, which wrote most of the code. Last updated 30 December 2026.</p>
-</footer>
 
 <script>
 (function () {
@@ -728,7 +723,7 @@ footer p{max-width:none}
     var cr = Math.min(f.W, f.F) * 0.3, cx = f.W * 0.6, cy = f.F * 0.42;
     c.strokeStyle = line; c.fillStyle = line; c.lineWidth = 1.5; c.globalAlpha = 0.9;
     c.beginPath(); c.arc(cx, cy, cr, 0, 7); c.moveTo(cx, 0); c.lineTo(cx, f.F); c.stroke();
-    c.beginPath(); c.arc(cx, cy, 3, 0, 7); c.fill(); c.globalAlpha = 1;
+    c.globalAlpha = 1;
     /* three lanes of track under the ground line, with a start line */
     c.lineWidth = 1; c.strokeStyle = muted;
     for (k = 0; k < 3; k++) { c.globalAlpha = [0.75, 0.4, 0.22][k]; c.beginPath(); c.moveTo(0, f.F + 0.5 + k * 7); c.lineTo(f.W, f.F + 0.5 + k * 7); c.stroke(); }
