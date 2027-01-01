@@ -118,7 +118,7 @@ section#contact{padding-bottom:72px}
   <div class="track" aria-labelledby="track-h">
     <div class="track-head">
       <h2 id="track-h">Track record</h2>
-      <span class="track-num num" id="tr-num">18</span>
+      <span class="track-num num" id="tr-num">19</span>
       <span class="track-unit">milestones</span>
       <div class="ranges" role="group" aria-label="Time range">
         <button type="button" data-range="1M" aria-pressed="false">1M</button>
@@ -176,7 +176,7 @@ section#contact{padding-bottom:72px}
     <button type="button" data-area="data" aria-pressed="false">Data</button>
     <button type="button" data-area="testing" aria-pressed="false">Testing</button>
     <button type="button" data-area="microsoft" aria-pressed="false">Microsoft platform</button>
-    <span class="count num" id="count" aria-live="polite">Showing 12 of 12</span>
+    <span class="count num" id="count" aria-live="polite">Showing 13 of 13</span>
   </div>
   <div class="holdings" id="holdings">
     <details data-area="data">
@@ -190,6 +190,19 @@ section#contact{padding-bottom:72px}
         <p class="checked">Checked: ran in Databricks Free Edition on 31 December 2026, on sample data and on real data. A second calculation in plain Python gives the same final levels, yearly returns and weights. 48 tests run on every push.</p>
         <div class="tags"><span><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>Databricks</span><span><svg class="ic" aria-hidden="true"><use href="#i-flow"/></svg>Apache Spark</span><span><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>Unity Catalog</span><span><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Python</span><span><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg>GitHub Actions</span></div>
         <a class="repo" href="https://github.com/pxbrar/index-data-pipeline">View the repository on GitHub</a>
+      </div>
+    </details>
+    <details data-area="data">
+      <summary><span class="sym">ONBD</span><span><span class="name">Dataset onboarding platform</span><span class="one">A new dataset is onboarded by adding one reviewed contract file. The platform does the rest.</span></span><span class="pill ok">Running in Databricks</span></summary>
+      <div class="more">
+        <ul>
+          <li>One contract per dataset drives loading, typing, checks, quarantine, publishing and the data dictionary, with no dataset-specific code.</li>
+          <li>Reads four file layouts, keeps the full history of a record's versions, and refuses a breaking contract change unless the version number goes up.</li>
+          <li>Run on real SEC and Treasury files: 97,729 records, none quarantined, using contracts written before any real file had been seen.</li>
+        </ul>
+        <p class="checked">Checked: ran in Databricks Free Edition on 31 December 2026, on sample files and on real ones. The sample report matched the local run line for line. 45 tests and a contract review run on every push.</p>
+        <div class="tags"><span><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>Databricks</span><span><svg class="ic" aria-hidden="true"><use href="#i-flow"/></svg>Apache Spark</span><span><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>Unity Catalog</span><span><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Python</span><span><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg>GitHub Actions</span></div>
+        <a class="repo" href="https://github.com/pxbrar/dataset-onboarding-platform">View the repository on GitHub</a>
       </div>
     </details>
     <details data-area="workday">
@@ -501,7 +514,8 @@ section#contact{padding-bottom:72px}
     ["2026-12-30", "d", "Published Time off carryover request"],
     ["2026-12-30", "d", "Published Payroll input pre-load check"],
     ["2026-12-30", "d", "Published Workday release regression pack"],
-    ["2026-12-31", "d", "Published Index data pipeline"]
+    ["2026-12-31", "d", "Published Index data pipeline"],
+    ["2026-12-31", "d", "Published Dataset onboarding platform"]
   ];
   var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   var pts = RAW.map(function (r, i) {
