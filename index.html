@@ -176,9 +176,22 @@ section#contact{padding-bottom:72px}
     <button type="button" data-area="data" aria-pressed="false">Data</button>
     <button type="button" data-area="testing" aria-pressed="false">Testing</button>
     <button type="button" data-area="microsoft" aria-pressed="false">Microsoft platform</button>
-    <span class="count num" id="count" aria-live="polite">Showing 13 of 13</span>
+    <span class="count num" id="count" aria-live="polite">Showing 14 of 14</span>
   </div>
   <div class="holdings" id="holdings">
+    <details data-area="data">
+      <summary><span class="sym">JRNL</span><span><span class="name">Futures trade journal</span><span class="one">A Databricks platform that rebuilds my own futures trading from NinjaTrader exports and checks it against the market's tick data.</span></span><span class="pill ok">Running in Databricks</span></summary>
+      <div class="more">
+        <ul>
+          <li>Rebuilds every trade from the fills, matches NinjaTrader's own trade list to the cent, and counts a trade copied across accounts as one decision.</li>
+          <li>Joins each trade to one-second bars built from tick data: how far it went against me, what other targets and stops would have done, and whether the day's trade limit was kept.</li>
+          <li>Everything is calculated twice, in PySpark and Spark SQL and again in plain Python, and the two must print the same report. Load tested at 200 million ticks.</li>
+        </ul>
+        <p class="checked">Checked: ran in Databricks Free Edition on 1 and 2 January 2027, on invented sample data and on my own exports. The two calculations agreed on every line of the report, and every check that must pass did. 129 tests run on every push. The repository holds invented data only.</p>
+        <div class="tags"><span><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>Databricks</span><span><svg class="ic" aria-hidden="true"><use href="#i-flow"/></svg>Apache Spark</span><span><svg class="ic" aria-hidden="true"><use href="#i-db"/></svg>SQL</span><span><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg>Unity Catalog</span><span><svg class="ic" aria-hidden="true"><use href="#i-code"/></svg>Python</span><span><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg>GitHub Actions</span></div>
+        <a class="repo" href="https://github.com/pxbrar/futures-trade-journal">View the repository on GitHub</a>
+      </div>
+    </details>
     <details data-area="data">
       <summary><span class="sym">INDX</span><span><span class="name">Index data pipeline</span><span class="one">A Databricks pipeline that turns daily share prices and company filings into a stock index.</span></span><span class="pill ok">Running in Databricks</span></summary>
       <div class="more">
